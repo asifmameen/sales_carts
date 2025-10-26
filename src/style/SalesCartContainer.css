@@ -1,0 +1,154 @@
+/* ========== Layout Containers ========== */
+.salescart-container {
+  background-color: #f6f7f9;
+  min-height: 100vh;
+  padding: 24px 0;
+}
+
+.page-container {
+  padding: 24px;
+}
+@media (min-width: 900px) {
+  .page-container {
+    padding: 24px;
+  }
+}
+@media (min-width: 1200px) {
+  .page-container {
+    padding: 24px 32px;
+  }
+}
+
+/* Responsive 2-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+.grid-left,
+.grid-right {
+  min-width: 0;
+}
+
+/* ========== Section Panels ========== */
+.section-paper {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Header Bar */
+.section-header.bar {
+  background: #15b7c8;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Footer Buttons */
+.section-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: #fff;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* ========== Discounts Table ========== */
+.discounts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.discounts-table thead th {
+  text-align: left;
+  font-weight: 600;
+  color: #334155;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #fafafa;
+}
+
+.discounts-table tbody tr {
+  background: #fff;
+}
+
+.discounts-table tbody tr:hover {
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.discounts-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+.col-enable {
+  width: 200px;
+  text-align: right;
+}
+
+.discount-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ========== Overview Section ========== */
+.overview-body {
+  padding: 14px 16px 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.overview-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+/* Product summary in overview */
+.product-header {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 14px 16px;
+  background: #fff;
+}
+
+.product-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.product-title {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.product-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+/* Divider Styling */
+.MuiDivider-root {
+  margin: 10px 0;
+}
+   
